@@ -1,0 +1,211 @@
+   1986 Fundamental Physical Constants --- extracted from the published tables (not a NIST file)
+
+   Source: nist/1986/codata86.pdf (NIST reprint of the 1986 CODATA tables; values cross-checked against nist/1986/1986RMP.pdf)
+   Extracted 2026-12-02; SI values only; full provenance, cgs units and suggested mapping in extracted_1986.csv
+   Columns: quantity 0-127, value(uncertainty) 128-155, unit 156-
+
+  Quantity                                                                                                                      Value(Uncertainty)          Unit
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+speed of light in vacuum                                                                                                        299 792 458                 m s^-1
+permeability of vacuum                                                                                                          12.566 370 614... e-7       N A^-2
+permittivity of vacuum 1/mu_0 c^2                                                                                               8.854 187 817... e-12       F m^-1
+Newtonian constant of gravitation                                                                                               6.672 59(85) e-11           m^3 kg^-1 s^-2
+Planck constant                                                                                                                 6.626 075 5(40) e-34        J s
+Planck constant, in electron volts: h/{e}                                                                                       4.135 669 2(12) e-15        eV s
+Planck constant, h/2pi                                                                                                          1.054 572 66(63) e-34       J s
+Planck constant, h/2pi, in electron volts: hbar/{e}                                                                             6.582 122 0(20) e-16        eV s
+Planck mass (hbar c/G)^1/2                                                                                                      2.176 71(14) e-8            kg
+Planck length hbar/m_P c = (hbar G/c^3)^1/2                                                                                     1.616 05(10) e-35           m
+Planck time l_P/c = (hbar G/c^5)^1/2                                                                                            5.390 56(34) e-44           s
+elementary charge [e]                                                                                                           1.602 177 33(49) e-19       C
+elementary charge [e/h]                                                                                                         2.417 988 36(72) e14        A J^-1
+magnetic flux quantum h/2e                                                                                                      2.067 834 61(61) e-15       Wb
+Josephson frequency-voltage quotient                                                                                            4.835 976 7(14) e14         Hz V^-1
+quantized Hall conductance                                                                                                      3.874 046 14(17) e-5        S
+quantized Hall resistance h/e^2 = mu_0 c/2 alpha                                                                                25 812.805 6(12)            Ohm
+Bohr magneton e hbar/2m_e                                                                                                       9.274 015 4(31) e-24        J T^-1
+Bohr magneton, in electron volts: mu_B/{e}                                                                                      5.788 382 63(52) e-5        eV T^-1
+Bohr magneton, in hertz: mu_B/h                                                                                                 1.399 624 18(42) e10        Hz T^-1
+Bohr magneton, in wavenumbers: mu_B/hc                                                                                          46.686 437(14)              m^-1 T^-1
+Bohr magneton, in kelvins: mu_B/k                                                                                               0.671 709 9(57)             K T^-1
+nuclear magneton e hbar/2m_p                                                                                                    5.050 786 6(17) e-27        J T^-1
+nuclear magneton, in electron volts: mu_N/{e}                                                                                   3.152 451 66(28) e-8        eV T^-1
+nuclear magneton, in hertz: mu_N/h                                                                                              7.622 591 4(23)             MHz T^-1
+nuclear magneton, in wavenumbers: mu_N/hc                                                                                       2.542 622 81(77) e-2        m^-1 T^-1
+nuclear magneton, in kelvins: mu_N/k                                                                                            3.658 246(31) e-4           K T^-1
+fine-structure constant mu_0 c e^2/2h                                                                                           7.297 353 08(33) e-3        
+inverse fine-structure constant                                                                                                 137.035 989 5(61)           
+Rydberg constant m_e c alpha^2/2h                                                                                               10 973 731.534(13)          m^-1
+Rydberg constant, in hertz: R_inf c                                                                                             3.289 841 949 9(39) e15     Hz
+Rydberg constant, in joules: R_inf hc                                                                                           2.179 874 1(13) e-18        J
+Rydberg constant, in eV: R_inf hc/{e}                                                                                           13.605 698 1(40)            eV
+Bohr radius alpha/4pi R_inf                                                                                                     0.529 177 249(24) e-10      m
+Hartree energy e^2/4pi epsilon_0 a_0 = 2R_inf hc                                                                                4.359 748 2(26) e-18        J
+Hartree energy, in eV: E_h/{e}                                                                                                  27.211 396 1(81)            eV
+quantum of circulation [h/2m_e]                                                                                                 3.636 948 07(33) e-4        m^2 s^-1
+quantum of circulation [h/m_e]                                                                                                  7.273 896 14(65) e-4        m^2 s^-1
+electron mass [m_e] [10^-31 kg]                                                                                                 9.109 389 7(54) e-31        kg
+electron mass [m_e] [10^-4 u]                                                                                                   5.485 799 03(13) e-4        u
+electron mass, in electron volts: m_e c^2/{e}                                                                                   0.510 999 06(15)            MeV
+electron-muon mass ratio                                                                                                        4.836 332 18(71) e-3        
+electron-proton mass ratio                                                                                                      5.446 170 13(11) e-4        
+electron-deuteron mass ratio                                                                                                    2.724 437 07(6) e-4         
+electron-alpha-particle mass ratio                                                                                              1.370 933 54(3) e-4         
+electron specific charge                                                                                                        -1.758 819 62(53) e11       C kg^-1
+electron molar mass                                                                                                             5.485 799 03(13) e-7        kg/mol
+Compton wavelength h/m_e c                                                                                                      2.426 310 58(22) e-12       m
+Compton wavelength, lambda_C/2pi = alpha a_0 = alpha^2/4pi R_inf                                                                3.861 593 23(35) e-13       m
+classical electron radius alpha^2 a_0                                                                                           2.817 940 92(38) e-15       m
+Thomson cross section (8pi/3) r_e^2                                                                                             0.665 246 16(18) e-28       m^2
+electron magnetic moment                                                                                                        928.477 01(31) e-26         J T^-1
+electron magnetic moment, in Bohr magnetons                                                                                     1.001 159 652 193(10)       
+electron magnetic moment, in nuclear magnetons                                                                                  1 838.282 000(37)           
+electron magnetic moment anomaly mu_e/mu_B - 1                                                                                  1.159 652 193(10) e-3       
+electron g-factor 2(1+a_e)                                                                                                      2.002 319 304 386(20)       
+electron-muon magnetic moment ratio                                                                                             206.766 967(30)             
+electron-proton magnetic moment ratio                                                                                           658.210 688 1(66)           
+muon mass [m_mu] [10^-28 kg]                                                                                                    1.883 532 7(11) e-28        kg
+muon mass [m_mu] [u]                                                                                                            0.113 428 913(17)           u
+muon mass, in electron volts: m_mu c^2/{e}                                                                                      105.658 389(34)             MeV
+muon-electron mass ratio                                                                                                        206.768 262(30)             
+muon molar mass                                                                                                                 1.134 289 13(17) e-4        kg/mol
+muon magnetic moment                                                                                                            4.490 451 4(15) e-26        J T^-1
+muon magnetic moment, in Bohr magnetons                                                                                         4.841 970 97(71) e-3        
+muon magnetic moment, in nuclear magnetons                                                                                      8.890 598 1(13)             
+muon magnetic moment anomaly [mu_mu/(e hbar/2m_mu)] - 1                                                                         1.165 923 0(84) e-3         
+muon g factor 2(1+a_mu)                                                                                                         2.002 331 846(17)           
+muon-proton magnetic moment ratio                                                                                               3.183 345 47(47)            
+proton mass [m_p] [10^-27 kg]                                                                                                   1.672 623 1(10) e-27        kg
+proton mass [m_p] [u]                                                                                                           1.007 276 470(12)           u
+proton mass, in electron volts: m_p c^2/{e}                                                                                     938.272 31(28)              MeV
+proton-electron mass ratio                                                                                                      1 836.152 701(37)           
+proton-muon mass ratio                                                                                                          8.880 244 4(13)             
+proton specific charge                                                                                                          9.578 830 9(29) e7          C kg^-1
+proton molar mass                                                                                                               1.007 276 470(12) e-3       kg/mol
+proton Compton wavelength h/m_p c                                                                                               1.321 410 02(12) e-15       m
+proton Compton wavelength, lambda_C,p/2pi                                                                                       2.103 089 37(19) e-16       m
+proton magnetic moment                                                                                                          1.410 607 61(47) e-26       J T^-1
+proton magnetic moment, in Bohr magnetons                                                                                       1.521 032 202(15) e-3       
+proton magnetic moment, in nuclear magnetons                                                                                    2.792 847 386(63)           
+diamagnetic shielding correction for protons in pure water, spherical sample, 25 degC, 1 - mu_p'/mu_p                           25.689(15) e-6              
+shielded proton magnetic moment (H2O, sph., 25 degC)                                                                            1.410 571 38(47) e-26       J T^-1
+shielded proton magnetic moment, in Bohr magnetons                                                                              1.520 993 129(17) e-3       
+shielded proton magnetic moment, in nuclear magnetons                                                                           2.792 775 642(64)           
+proton gyromagnetic ratio [gamma_p]                                                                                             26 752.212 8(81) e4         s^-1 T^-1
+proton gyromagnetic ratio [gamma_p/2pi]                                                                                         42.577 469(13)              MHz T^-1
+proton gyromagnetic ratio, uncorrected (H2O, sph., 25 degC) [gamma_p']                                                          26 751.525 5(81) e4         s^-1 T^-1
+proton gyromagnetic ratio, uncorrected (H2O, sph., 25 degC) [gamma_p'/2pi]                                                      42.576 375(13)              MHz T^-1
+neutron mass [m_n] [10^-27 kg]                                                                                                  1.674 928 6(10) e-27        kg
+neutron mass [m_n] [u]                                                                                                          1.008 664 904(14)           u
+neutron mass, in electron volts: m_n c^2/{e}                                                                                    939.565 63(28)              MeV
+neutron-electron mass ratio                                                                                                     1 838.683 662(40)           
+neutron-proton mass ratio                                                                                                       1.001 378 404(9)            
+neutron molar mass                                                                                                              1.008 664 904(14) e-3       kg/mol
+neutron Compton wavelength h/m_n c                                                                                              1.319 591 10(12) e-15       m
+neutron Compton wavelength, lambda_C,n/2pi                                                                                      2.100 194 45(19) e-16       m
+neutron magnetic moment                                                                                                         0.966 237 07(40) e-26       J T^-1
+neutron magnetic moment, in Bohr magnetons                                                                                      1.041 875 63(25) e-3        
+neutron magnetic moment, in nuclear magnetons                                                                                   1.913 042 75(45)            
+neutron-electron magnetic moment ratio                                                                                          1.040 668 82(25) e-3        
+neutron-proton magnetic moment ratio                                                                                            0.684 979 34(16)            
+deuteron mass [m_d] [10^-27 kg]                                                                                                 3.343 586 0(20) e-27        kg
+deuteron mass [m_d] [u]                                                                                                         2.013 553 214(24)           u
+deuteron mass, in electron volts: m_d c^2/{e}                                                                                   1 875.613 39(57)            MeV
+deuteron-electron mass ratio                                                                                                    3 670.483 014(75)           
+deuteron-proton mass ratio                                                                                                      1.999 007 496(6)            
+deuteron molar mass                                                                                                             2.013 553 214(24) e-3       kg/mol
+deuteron magnetic moment                                                                                                        0.433 073 75(15) e-26       J T^-1
+deuteron magnetic moment, in Bohr magnetons                                                                                     0.466 975 447 9(91) e-3     
+deuteron magnetic moment, in nuclear magnetons                                                                                  0.857 438 230(24)           
+deuteron-electron magnetic moment ratio                                                                                         0.466 434 546 0(91) e-3     
+deuteron-proton magnetic moment ratio                                                                                           0.307 012 203 5(51)         
+Avogadro constant                                                                                                               6.022 136 7(36) e23         mol^-1
+atomic mass constant m_u = (1/12) m(12C)                                                                                        1.660 540 2(10) e-27        kg
+atomic mass constant, in electron volts: m_u c^2/{e}                                                                            931.494 32(28)              MeV
+Faraday constant N_A e                                                                                                          96 485.309(29)              C mol^-1
+molar Planck constant [N_A h]                                                                                                   3.990 313 23(36) e-10       J s mol^-1
+molar Planck constant [N_A hc]                                                                                                  0.119 626 58(11)            J m mol^-1
+molar gas constant                                                                                                              8.314 510(70)               J mol^-1 K^-1
+Boltzmann constant R/N_A                                                                                                        1.380 658(12) e-23          J K^-1
+Boltzmann constant, in electron volts: k/{e}                                                                                    8.617 385(73) e-5           eV K^-1
+Boltzmann constant, in hertz: k/h                                                                                               2.083 674(18) e10           Hz K^-1
+Boltzmann constant, in wavenumbers: k/hc                                                                                        69.503 87(59)               m^-1 K^-1
+molar volume (ideal gas) RT/p, T = 273.15 K, p = 101 325 Pa                                                                     0.022 414 10(19)            m^3 mol^-1
+Loschmidt constant N_A/V_m (T = 273.15 K, p = 101 325 Pa)                                                                       2.686 763(23) e25           mol^-3
+molar volume (ideal gas) RT/p, T = 273.15 K, p = 100 kPa                                                                        0.022 711 08(19)            m^3 mol^-1
+Sackur-Tetrode constant (absolute entropy constant) 5/2 + ln[(2 pi m_u k T_1/h^2)^3/2 k T_1/p_0], T_1 = 1 K, p_0 = 100 kPa      -1.151 693(21)              
+Sackur-Tetrode constant (absolute entropy constant) 5/2 + ln[(2 pi m_u k T_1/h^2)^3/2 k T_1/p_0], T_1 = 1 K, p_0 = 101 325 Pa   -1.164 856(21)              
+Stefan-Boltzmann constant (pi^2/60) k^4/hbar^3 c^2                                                                              5.670 51(19) e-8            W m^-2 K^-4
+first radiation constant 2 pi h c^2                                                                                             3.741 774 9(22) e-16        W m^2
+second radiation constant hc/k                                                                                                  0.014 387 69(12)            m K
+Wien displacement law constant b = lambda_max T = c_2/4.965 114 23...                                                           2.897 756(24) e-3           m K
+electron volt, (e/C) J = {e} J                                                                                                  1.602 177 33(49) e-19       J
+(unified) atomic mass unit 1 u = m_u = (1/12) m(12C)                                                                            1.660 540 2(10) e-27        kg
+standard atmosphere                                                                                                             101 325                     Pa
+standard acceleration of gravity                                                                                                9.806 65                    m s^-2
+BIPM maintained ohm Omega_69-BI, Omega_BI85 = Omega_69-BI(January 1, 1985)                                                      0.999 998 437(50)           Ohm
+BIPM maintained ohm, Drift rate of Omega_69-BI                                                                                  -0.056 6(15)                micro-Ohm/a
+BIPM maintained volt V_76-BI = 483 594.0 GHz (h/2e)                                                                             0.999 992 41(30)            V
+BIPM maintained ampere A_BIPM = V_76-BI/Omega_69-BI                                                                             0.999 993 97(30)            A
+Cu x unit: lambda(Cu K alpha_1) = 1537.400 xu                                                                                   1.002 077 89(70) e-13       m
+Mo x unit: lambda(Mo K alpha_1) = 707.831 xu                                                                                    1.002 099 38(45) e-13       m
+A*: lambda(W K alpha_1) = 0.209 010 0 A*                                                                                        1.000 014 81(92) e-10       m
+lattice spacing of Si (in vacuum, 22.5 degC)                                                                                    0.543 101 96(11)            nm
+lattice spacing of Si, d_220 = a/sqrt(8)                                                                                        0.192 015 540(40)           nm
+molar volume of Si M(Si)/rho(Si) = N_A a^3/8                                                                                    12.058 817 9(89)            cm^3/mol
+1 J = [kg]                                                                                                                      1.112 650 06 e-17           kg
+1 J = [m^-1]                                                                                                                    5.034 112 5(30) e24         m^-1
+1 J = [Hz]                                                                                                                      1.509 188 97(90) e33        Hz
+1 kg = [J]                                                                                                                      8.987 551 787 e16           J
+1 kg = [m^-1]                                                                                                                   4.524 434 7(27) e41         m^-1
+1 kg = [Hz]                                                                                                                     1.356 391 40(81) e50        Hz
+1 m^-1 = [J]                                                                                                                    1.986 447 5(12) e-25        J
+1 m^-1 = [kg]                                                                                                                   2.210 220 9(13) e-42        kg
+1 m^-1 = [Hz]                                                                                                                   299 792 458                 Hz
+1 Hz = [J]                                                                                                                      6.626 075 5(40) e-34        J
+1 Hz = [kg]                                                                                                                     7.372 503 2(44) e-51        kg
+1 Hz = [m^-1]                                                                                                                   3.335 640 952 e-9           m^-1
+1 K = [J]                                                                                                                       1.380 658(12) e-23          J
+1 K = [kg]                                                                                                                      1.536 189(13) e-40          kg
+1 K = [m^-1]                                                                                                                    69.503 87(59)               m^-1
+1 K = [Hz]                                                                                                                      2.083 674(18) e10           Hz
+1 eV = [J]                                                                                                                      1.602 177 33(49) e-19       J
+1 eV = [kg]                                                                                                                     1.782 662 70(54) e-36       kg
+1 eV = [m^-1]                                                                                                                   806 554.10(24)              m^-1
+1 eV = [Hz]                                                                                                                     2.417 988 36(72) e14        Hz
+1 u = [J]                                                                                                                       1.492 419 09(88) e-10       J
+1 u = [kg]                                                                                                                      1.660 540 2(10) e-27        kg
+1 u = [m^-1]                                                                                                                    7.513 005 63(67) e14        m^-1
+1 u = [Hz]                                                                                                                      2.252 342 42(20) e23        Hz
+1 hartree = [J]                                                                                                                 4.359 748 2(26) e-18        J
+1 hartree = [kg]                                                                                                                4.850 874 1(29) e-35        kg
+1 hartree = [m^-1]                                                                                                              21 947 463.067(26)          m^-1
+1 hartree = [Hz]                                                                                                                6.579 683 899 9(78) e15     Hz
+1 J = [K]                                                                                                                       7.242 924(61) e22           K
+1 J = [eV]                                                                                                                      6.241 506 4(19) e18         eV
+1 J = [u]                                                                                                                       6.700 530 8(40) e9          u
+1 J = [hartree]                                                                                                                 2.293 710 4(14) e17         hartree
+1 kg = [K]                                                                                                                      6.509 616(55) e39           K
+1 kg = [eV]                                                                                                                     5.609 586 2(17) e35         eV
+1 kg = [u]                                                                                                                      6.022 136 7(36) e26         u
+1 kg = [hartree]                                                                                                                2.061 484 1(12) e34         hartree
+1 m^-1 = [K]                                                                                                                    0.014 387 69(12)            K
+1 m^-1 = [eV]                                                                                                                   1.239 842 44(37) e-6        eV
+1 m^-1 = [u]                                                                                                                    1.331 025 22(12) e-15       u
+1 m^-1 = [hartree]                                                                                                              4.556 335 267 2(54) e-8     hartree
+1 Hz = [K]                                                                                                                      4.799 216(41) e-11          K
+1 Hz = [eV]                                                                                                                     4.135 669 2(12) e-15        eV
+1 Hz = [u]                                                                                                                      4.439 822 24(40) e-24       u
+1 Hz = [hartree]                                                                                                                1.519 829 850 8(18) e-16    hartree
+1 K = [eV]                                                                                                                      8.617 385(73) e-5           eV
+1 K = [u]                                                                                                                       9.251 140(78) e-14          u
+1 K = [hartree]                                                                                                                 3.166 829(27) e-6           hartree
+1 eV = [K]                                                                                                                      11 604.45(10)               K
+1 eV = [u]                                                                                                                      1.073 543 85(33) e-9        u
+1 eV = [hartree]                                                                                                                0.036 749 309(11)           hartree
+1 u = [K]                                                                                                                       1.080 947 8(91) e13         K
+1 u = [eV]                                                                                                                      931.494 32(28) e6           eV
+1 u = [hartree]                                                                                                                 3.423 177 25(31) e7         hartree
+1 hartree = [K]                                                                                                                 3.157 733(27) e5            K
+1 hartree = [eV]                                                                                                                27.211 396 1(81)            eV
+1 hartree = [u]                                                                                                                 2.921 262 69(26) e-8        u

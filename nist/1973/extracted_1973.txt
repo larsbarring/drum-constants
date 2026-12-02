@@ -1,0 +1,103 @@
+   1973 Fundamental Physical Constants --- extracted from the published tables (not a NIST file)
+
+   Source: nist/1973/1973JPCRD.pdf (Cohen & Taylor, J. Phys. Chem. Ref. Data 2, 663 (1973))
+   Extracted 2026-12-02; SI values only; full provenance, cgs units and suggested mapping in extracted_1973.csv
+   Columns: quantity 0-107, value(uncertainty) 108-131, unit 132-
+
+  Quantity                                                                                                  Value(Uncertainty)      Unit
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+Speed of light in vacuum                                                                                    299792458(1.2)          m s^-1
+Permeability of vacuum                                                                                      12.5663706144 e-7       H m^-1
+Permittivity of vacuum, 1/mu_0 c^2                                                                          8.854187818(71) e-12    F m^-1
+Fine-structure constant, [mu_0 c^2/4pi](e^2/hbar c) [alpha]                                                 7.2973506(60) e-3       
+Fine-structure constant, [mu_0 c^2/4pi](e^2/hbar c) [alpha^-1]                                              137.03604(11)           
+Elementary charge                                                                                           1.6021892(46) e-19      C
+Planck constant [h]                                                                                         6.626176(36) e-34       J s
+Planck constant [hbar=h/2pi]                                                                                1.0545887(57) e-34      J s
+Avogadro constant                                                                                           6.022045(31) e23        mol^-1
+Atomic mass unit, 10^-3 kg mol^-1 N_A^-1                                                                    1.6605655(86) e-27      kg
+Electron rest mass [m_e] [10^-31 kg]                                                                        9.109534(47) e-31       kg
+Electron rest mass [m_e] [10^-4 u]                                                                          5.4858026(21) e-4       u
+Proton rest mass [m_p] [10^-27 kg]                                                                          1.6726485(86) e-27      kg
+Proton rest mass [m_p] [u]                                                                                  1.007276470(11)         u
+Ratio of proton mass to electron mass                                                                       1836.15152(70)          
+Neutron rest mass [m_n] [10^-27 kg]                                                                         1.6749543(86) e-27      kg
+Neutron rest mass [m_n] [u]                                                                                 1.008665012(37)         u
+Electron charge to mass ratio                                                                               1.7588047(49) e11       C kg^-1
+Magnetic flux quantum, [c]^-1 (hc/2e) [Phi_0]                                                               2.0678506(54) e-15      Wb
+Magnetic flux quantum, [c]^-1 (hc/2e) [h/e]                                                                 4.135701(11) e-15       J s C^-1
+Josephson frequency-voltage ratio                                                                           4.835939(13) e14        Hz V^-1
+Quantum of circulation [h/2m_e]                                                                             3.6369455(60) e-4       J s kg^-1
+Quantum of circulation [h/m_e]                                                                              7.273891(12) e-4        J s kg^-1
+Faraday constant, N_A e                                                                                     9.648456(27) e4         C mol^-1
+Rydberg constant, [mu_0 c^2/4pi]^2 (m_e e^4/4pi hbar^3 c)                                                   1.097373177(83) e7      m^-1
+Bohr radius, [mu_0 c^2/4pi]^-1 (hbar^2/m_e e^2) = alpha/4pi R_inf                                           5.2917706(44) e-11      m
+Classical electron radius, [mu_0 c^2/4pi] (e^2/m_e c^2) = alpha^3/4pi R_inf                                 2.8179380(70) e-15      m
+Thomson cross section, (8/3) pi r_e^2                                                                       0.6652448(33) e-28      m^2
+Free electron g-factor, or electron magnetic moment in Bohr magnetons                                       1.0011596567(35)        
+Free muon g-factor, or muon magnetic moment in units of [c] (e hbar/2m_mu c)                                1.00116616(31)          
+Bohr magneton, [c] (e hbar/2m_e c)                                                                          9.274078(36) e-24       J T^-1
+Electron magnetic moment                                                                                    9.284832(36) e-24       J T^-1
+Gyromagnetic ratio of protons in H2O [gamma_p']                                                             2.6751301(75) e8        s^-1 T^-1
+Gyromagnetic ratio of protons in H2O [gamma_p'/2pi]                                                         4.257602(12) e7         Hz T^-1
+gamma_p' corrected for diamagnetism of H2O [gamma_p]                                                        2.6751987(75) e8        s^-1 T^-1
+gamma_p' corrected for diamagnetism of H2O [gamma_p/2pi]                                                    4.257711(12) e7         Hz T^-1
+Magnetic moment of protons in H2O in Bohr magnetons                                                         1.52099322(10) e-3      
+Proton magnetic moment in Bohr magnetons                                                                    1.521032209(16) e-3     
+Ratio of electron and proton magnetic moments                                                               658.2106880(66)         
+Proton magnetic moment                                                                                      1.4106171(55) e-26      J T^-1
+Magnetic moment of protons in H2O in nuclear magnetons                                                      2.7927740(11)           
+mu_p'/mu_N corrected for diamagnetism of H2O                                                                2.7928456(11)           
+Nuclear magneton, [c](e hbar/2m_p c)                                                                        5.050824(20) e-27       J T^-1
+Ratio of muon and proton magnetic moments                                                                   3.1833402(72)           
+Muon magnetic moment                                                                                        4.490474(18) e-26       J T^-1
+Ratio of muon mass to electron mass                                                                         206.76865(47)           
+Muon rest mass [m_mu] [10^-28 kg]                                                                           1.883566(11) e-28       kg
+Muon rest mass [m_mu] [u]                                                                                   0.11342920(26)          u
+Compton wavelength of the electron, h/m_e c = alpha^2/2R_inf [lambda_C]                                     2.4263089(40) e-12      m
+Compton wavelength of the electron, h/m_e c = alpha^2/2R_inf [lambdabar_C = lambda_C/2pi = alpha a_0]       3.8615905(64) e-13      m
+Compton wavelength of the proton, h/m_p c [lambda_C,p]                                                      1.3214099(22) e-15      m
+Compton wavelength of the proton, h/m_p c [lambdabar_C,p = lambda_C,p/2pi]                                  2.1030892(36) e-16      m
+Compton wavelength of the neutron, h/m_n c [lambda_C,n]                                                     1.3195909(22) e-15      m
+Compton wavelength of the neutron, h/m_n c [lambdabar_C,n = lambda_C,n/2pi]                                 2.1001941(35) e-16      m
+Molar volume of ideal gas at s.t.p.                                                                         22.41383(70) e-3        m^3 mol^-1
+Molar gas constant, p_0 V_m/T_0 (T_0 = 273.15 K; p_0 = 101325 Pa = 1 atm) [R] [J mol^-1 K^-1]               8.31441(26)             J mol^-1 K^-1
+Molar gas constant, p_0 V_m/T_0 (T_0 = 273.15 K; p_0 = 101325 Pa = 1 atm) [R] [10^-5 m^3 atm mol^-1 K^-1]   8.20568(26) e-5         m^3 atm mol^-1 K^-1
+Boltzmann constant, R/N_A                                                                                   1.380662(44) e-23       J K^-1
+Stefan-Boltzmann constant, pi^2 k^4/60 hbar^3 c^2                                                           5.67032(71) e-8         W m^-2 K^-4
+First radiation constant, 2 pi h c^2                                                                        3.741832(20) e-16       W m^2
+Second radiation constant, hc/k                                                                             1.438786(45) e-2        m K
+Gravitational constant                                                                                      6.6720(41) e-11         m^3 s^-2 kg^-1
+Ratio of 1 January 1969 BIPM ampere to SI ampere                                                            1.0000007(26)           
+Ratio of 1 January 1969 BIPM ohm to SI ohm                                                                  0.99999947(19)          
+Ratio of 1 January 1969 BIPM volt to SI volt                                                                1.0000002(26)           
+Josephson frequency-voltage ratio used to define V_BI69                                                     4.83594000 e14          Hz V_BI69^-1
+Ratio, kx-unit to angstrom, Lambda = lambda(A)/lambda(kxu); lambda(Cu K alpha_1) = 1.537400 kxu             1.0020772(54)           
+Ratio, A* to angstrom, Lambda* = lambda(A)/lambda(A*); lambda(W K alpha_1) = 0.2090100 A*                   1.0000205(56)           
+Voltage-wavelength conversion product, V lambda = hc/e [V lambda(kxu)]                                      1.2372820(66) e4        V kxu
+Voltage-wavelength conversion product, V lambda = hc/e [V lambda(A*)]                                       1.2398266(70) e4        V A*
+Compton wavelength of the electron, h/m_e c [lambda_C(kxu)]                                                 24.21279(13) e-3        kxu
+Compton wavelength of the electron, h/m_e c [lambda_C(A*)]                                                  24.26259(14) e-3        A*
+1 kilogram (kg c^2)                                                                                         5.609545(16) e29        MeV
+1 Atomic mass unit (u c^2)                                                                                  931.5016(26)            MeV
+1 Electron mass (m_e c^2)                                                                                   0.5110034(14)           MeV
+1 Muon mass (m_mu c^2)                                                                                      105.65948(35)           MeV
+1 Proton mass (m_p c^2)                                                                                     938.2796(27)            MeV
+1 Neutron mass (m_n c^2)                                                                                    939.5731(27)            MeV
+1 Electron volt                                                                                             1.6021892(46) e-19      J
+1 Electron volt [1eV/h]                                                                                     2.4179696(63) e14       Hz
+1 Electron volt [1eV/hc]                                                                                    8.065479(21) e5         m^-1
+1 Electron volt [1eV/k]                                                                                     1.160450(36) e4         K
+Voltage-wavelength conversion, hc                                                                           1.2398520(32) e-6       eV m
+Rydberg constant [R_inf hc] [10^-18 J]                                                                      2.179907(12) e-18       J
+Rydberg constant [R_inf hc] [eV]                                                                            13.605804(36)           eV
+Rydberg constant [R_inf c]                                                                                  3.28984200(25) e15      Hz
+Rydberg constant [R_inf hc/k]                                                                               1.578885(49) e5         K
+Bohr magneton [mu_B]                                                                                        5.7883785(95) e-5       eV T^-1
+Bohr magneton [mu_B/h]                                                                                      1.3996123(39) e10       Hz T^-1
+Bohr magneton [mu_B/hc]                                                                                     46.68604(13)            m^-1 T^-1
+Bohr magneton [mu_B/k]                                                                                      0.671712(21)            K T^-1
+Nuclear magneton [mu_N]                                                                                     3.1524515(53) e-8       eV T^-1
+Nuclear magneton [mu_N/h]                                                                                   7.622532(22) e6         Hz T^-1
+Nuclear magneton [mu_N/hc]                                                                                  2.5426030(72) e-2       m^-1 T^-1
+Nuclear magneton [mu_N/k]                                                                                   3.65826(12) e-4         K T^-1
